@@ -1,64 +1,64 @@
 {
-  "as_of": "2026-11-30T23:22:37.355371-05:00",
+  "as_of": "2026-12-02T07:10:18.574068-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
-      "price": "354.0000",
-      "change_percent": "-1.2662%",
-      "as_of": "2026-11-30T23:22:37.355371-05:00",
-      "latest_trading_day": "2026-11-30",
+      "price": "351.1900",
+      "change_percent": "-0.7938%",
+      "as_of": "2026-12-02T07:10:18.574068-05:00",
+      "latest_trading_day": "2026-12-01",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
     },
     {
       "symbol": "COMP",
-      "price": "10.5300",
-      "change_percent": "-3.8356%",
-      "as_of": "2026-11-30T23:22:37.355371-05:00",
-      "latest_trading_day": "2026-11-30",
+      "price": "11.1200",
+      "change_percent": "5.6030%",
+      "as_of": "2026-12-02T07:10:18.574068-05:00",
+      "latest_trading_day": "2026-12-01",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
     },
     {
       "symbol": "AMZN",
-      "price": "258.7400",
-      "change_percent": "1.8180%",
-      "as_of": "2026-11-30T23:22:37.355371-05:00",
-      "latest_trading_day": "2026-11-30",
+      "price": "262.4800",
+      "change_percent": "1.4455%",
+      "as_of": "2026-12-02T07:10:18.574068-05:00",
+      "latest_trading_day": "2026-12-01",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
     },
     {
       "symbol": "GOOGL",
-      "price": "295.1600",
-      "change_percent": "7.3465%",
-      "as_of": "2026-11-30T23:22:37.355371-05:00",
-      "latest_trading_day": "2026-11-30",
+      "price": "299.9750",
+      "change_percent": "1.6313%",
+      "as_of": "2026-12-02T07:10:18.574068-05:00",
+      "latest_trading_day": "2026-12-01",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
     },
     {
       "symbol": "META",
-      "price": "633.4700",
-      "change_percent": "0.7171%",
-      "as_of": "2026-11-30T23:22:37.355371-05:00",
-      "latest_trading_day": "2026-11-30",
+      "price": "647.9700",
+      "change_percent": "2.2890%",
+      "as_of": "2026-12-02T07:10:18.574068-05:00",
+      "latest_trading_day": "2026-12-01",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
     }
   ],
   "us_holiday": {
-    "name": "National Mason Jar Day",
+    "name": "International Day for the Abolition of Slavery",
     "region": "US",
-    "date": "2026-11-30",
-    "link": "https://www.checkiday.com/cc2de6198811edc3aa08aa1830d552bc/national-mason-jar-day",
+    "date": "2026-12-02",
+    "link": "https://www.checkiday.com/966c18575f2c17cb928b5f914f778b0c/international-day-for-the-abolition-of-slavery",
     "source": "Checkiday"
   },
   "world_observance": {
-    "name": "Saint Andrew's Day",
-    "region": "United Kingdom",
-    "date": "2026-11-30",
-    "link": "https://date.nager.at/",
-    "source": "Nager.Date"
+    "name": "International Day for the Abolition of Slavery",
+    "region": "WORLD",
+    "date": "2026-12-02",
+    "link": "https://www.checkiday.com/966c18575f2c17cb928b5f914f778b0c/international-day-for-the-abolition-of-slavery",
+    "source": "Checkiday"
   }
 }
