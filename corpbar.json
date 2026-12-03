@@ -1,64 +1,64 @@
 {
-  "as_of": "2026-12-02T07:10:18.574068-05:00",
+  "as_of": "2026-12-03T11:12:26.775368-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
-      "price": "351.1900",
-      "change_percent": "-0.7938%",
-      "as_of": "2026-12-02T07:10:18.574068-05:00",
-      "latest_trading_day": "2026-12-01",
+      "price": "350.9500",
+      "change_percent": "-0.0683%",
+      "as_of": "2026-12-03T11:12:26.775368-05:00",
+      "latest_trading_day": "2026-12-02",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
     },
     {
       "symbol": "COMP",
-      "price": "11.1200",
-      "change_percent": "5.6030%",
-      "as_of": "2026-12-02T07:10:18.574068-05:00",
-      "latest_trading_day": "2026-12-01",
+      "price": "11.1900",
+      "change_percent": "0.6295%",
+      "as_of": "2026-12-03T11:12:26.775368-05:00",
+      "latest_trading_day": "2026-12-02",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
     },
     {
       "symbol": "AMZN",
-      "price": "262.4800",
-      "change_percent": "1.4455%",
-      "as_of": "2026-12-02T07:10:18.574068-05:00",
-      "latest_trading_day": "2026-12-01",
+      "price": "262.4700",
+      "change_percent": "-0.0038%",
+      "as_of": "2026-12-03T11:12:26.775368-05:00",
+      "latest_trading_day": "2026-12-02",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
     },
     {
       "symbol": "GOOGL",
-      "price": "299.9750",
-      "change_percent": "1.6313%",
-      "as_of": "2026-12-02T07:10:18.574068-05:00",
-      "latest_trading_day": "2026-12-01",
+      "price": "291.6300",
+      "change_percent": "-2.7819%",
+      "as_of": "2026-12-03T11:12:26.775368-05:00",
+      "latest_trading_day": "2026-12-02",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
     },
     {
       "symbol": "META",
-      "price": "647.9700",
-      "change_percent": "2.2890%",
-      "as_of": "2026-12-02T07:10:18.574068-05:00",
-      "latest_trading_day": "2026-12-01",
+      "price": "646.3000",
+      "change_percent": "-0.2577%",
+      "as_of": "2026-12-03T11:12:26.775368-05:00",
+      "latest_trading_day": "2026-12-02",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
     }
   ],
   "us_holiday": {
-    "name": "International Day for the Abolition of Slavery",
+    "name": "International Day of Persons with Disabilities",
     "region": "US",
-    "date": "2026-12-02",
-    "link": "https://www.checkiday.com/966c18575f2c17cb928b5f914f778b0c/international-day-for-the-abolition-of-slavery",
+    "date": "2026-12-03",
+    "link": "https://www.checkiday.com/bb168c02855a8b9c7fa794f96d72942d/international-day-of-persons-with-disabilities",
     "source": "Checkiday"
   },
   "world_observance": {
-    "name": "International Day for the Abolition of Slavery",
+    "name": "International Day of Persons with Disabilities",
     "region": "WORLD",
-    "date": "2026-12-02",
-    "link": "https://www.checkiday.com/966c18575f2c17cb928b5f914f778b0c/international-day-for-the-abolition-of-slavery",
+    "date": "2026-12-03",
+    "link": "https://www.checkiday.com/bb168c02855a8b9c7fa794f96d72942d/international-day-of-persons-with-disabilities",
     "source": "Checkiday"
   }
 }
