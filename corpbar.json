@@ -1,64 +1,64 @@
 {
-  "as_of": "2026-12-09T23:50:40.491903-05:00",
+  "as_of": "2026-12-11T01:54:19.849728-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
-      "price": "352.2700",
-      "change_percent": "-0.5028%",
-      "as_of": "2026-12-09T23:50:40.491903-05:00",
-      "latest_trading_day": "2026-12-09",
+      "price": "341.4300",
+      "change_percent": "-3.0772%",
+      "as_of": "2026-12-11T01:54:19.849728-05:00",
+      "latest_trading_day": "2026-12-10",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
     },
     {
       "symbol": "COMP",
-      "price": "11.3300",
-      "change_percent": "4.2318%",
-      "as_of": "2026-12-09T23:50:40.491903-05:00",
-      "latest_trading_day": "2026-12-09",
+      "price": "10.4500",
+      "change_percent": "-7.7670%",
+      "as_of": "2026-12-11T01:54:19.849728-05:00",
+      "latest_trading_day": "2026-12-10",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
     },
     {
       "symbol": "AMZN",
-      "price": "257.5500",
-      "change_percent": "-0.7247%",
-      "as_of": "2026-12-09T23:50:40.491903-05:00",
-      "latest_trading_day": "2026-12-09",
+      "price": "249.8900",
+      "change_percent": "-2.9742%",
+      "as_of": "2026-12-11T01:54:19.849728-05:00",
+      "latest_trading_day": "2026-12-10",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
     },
     {
       "symbol": "GOOGL",
-      "price": "282.5400",
-      "change_percent": "-0.7064%",
-      "as_of": "2026-12-09T23:50:40.491903-05:00",
-      "latest_trading_day": "2026-12-09",
+      "price": "271.9800",
+      "change_percent": "-3.7375%",
+      "as_of": "2026-12-11T01:54:19.849728-05:00",
+      "latest_trading_day": "2026-12-10",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
     },
     {
       "symbol": "META",
-      "price": "651.1700",
-      "change_percent": "-1.4305%",
-      "as_of": "2026-12-09T23:50:40.491903-05:00",
-      "latest_trading_day": "2026-12-09",
+      "price": "649.3400",
+      "change_percent": "-0.2810%",
+      "as_of": "2026-12-11T01:54:19.849728-05:00",
+      "latest_trading_day": "2026-12-10",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
     }
   ],
   "us_holiday": {
-    "name": "International Anti-Corruption Day",
+    "name": "International Mountain Day",
     "region": "US",
-    "date": "2026-12-09",
-    "link": "https://www.checkiday.com/6ff3c3c188ef2e66d6455c3833ba896e/international-anti-corruption-day",
+    "date": "2026-12-11",
+    "link": "https://www.checkiday.com/cf2396e8276531e6062f9328573cf92e/international-mountain-day",
     "source": "Checkiday"
   },
   "world_observance": {
-    "name": "International Anti-Corruption Day",
+    "name": "International Mountain Day",
     "region": "WORLD",
-    "date": "2026-12-09",
-    "link": "https://www.checkiday.com/6ff3c3c188ef2e66d6455c3833ba896e/international-anti-corruption-day",
+    "date": "2026-12-11",
+    "link": "https://www.checkiday.com/cf2396e8276531e6062f9328573cf92e/international-mountain-day",
     "source": "Checkiday"
   }
 }
