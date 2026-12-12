@@ -1,64 +1,64 @@
 {
-  "as_of": "2026-12-11T01:54:19.849728-05:00",
+  "as_of": "2026-12-12T01:52:52.091764-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
-      "price": "341.4300",
-      "change_percent": "-3.0772%",
-      "as_of": "2026-12-11T01:54:19.849728-05:00",
-      "latest_trading_day": "2026-12-10",
+      "price": "338.6500",
+      "change_percent": "-0.8142%",
+      "as_of": "2026-12-12T01:52:52.091764-05:00",
+      "latest_trading_day": "2026-12-11",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
     },
     {
       "symbol": "COMP",
-      "price": "10.4500",
-      "change_percent": "-7.7670%",
-      "as_of": "2026-12-11T01:54:19.849728-05:00",
-      "latest_trading_day": "2026-12-10",
+      "price": "10.7500",
+      "change_percent": "2.8708%",
+      "as_of": "2026-12-12T01:52:52.091764-05:00",
+      "latest_trading_day": "2026-12-11",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
     },
     {
       "symbol": "AMZN",
-      "price": "249.8900",
-      "change_percent": "-2.9742%",
-      "as_of": "2026-12-11T01:54:19.849728-05:00",
-      "latest_trading_day": "2026-12-10",
+      "price": "252.3900",
+      "change_percent": "1.0004%",
+      "as_of": "2026-12-12T01:52:52.091764-05:00",
+      "latest_trading_day": "2026-12-11",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
     },
     {
       "symbol": "GOOGL",
-      "price": "271.9800",
-      "change_percent": "-3.7375%",
-      "as_of": "2026-12-11T01:54:19.849728-05:00",
-      "latest_trading_day": "2026-12-10",
+      "price": "268.8500",
+      "change_percent": "-1.1508%",
+      "as_of": "2026-12-12T01:52:52.091764-05:00",
+      "latest_trading_day": "2026-12-11",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
     },
     {
       "symbol": "META",
-      "price": "649.3400",
-      "change_percent": "-0.2810%",
-      "as_of": "2026-12-11T01:54:19.849728-05:00",
-      "latest_trading_day": "2026-12-10",
+      "price": "687.3400",
+      "change_percent": "5.8521%",
+      "as_of": "2026-12-12T01:52:52.091764-05:00",
+      "latest_trading_day": "2026-12-11",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
     }
   ],
   "us_holiday": {
-    "name": "International Mountain Day",
+    "name": "International Shareware Day",
     "region": "US",
-    "date": "2026-12-11",
-    "link": "https://www.checkiday.com/cf2396e8276531e6062f9328573cf92e/international-mountain-day",
+    "date": "2026-12-12",
+    "link": "https://www.checkiday.com/001584c075ee2b1622f49261109ba5d9/international-shareware-day",
     "source": "Checkiday"
   },
   "world_observance": {
-    "name": "International Mountain Day",
+    "name": "International Shareware Day",
     "region": "WORLD",
-    "date": "2026-12-11",
-    "link": "https://www.checkiday.com/cf2396e8276531e6062f9328573cf92e/international-mountain-day",
+    "date": "2026-12-12",
+    "link": "https://www.checkiday.com/001584c075ee2b1622f49261109ba5d9/international-shareware-day",
     "source": "Checkiday"
   }
 }
