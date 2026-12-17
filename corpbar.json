@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-16T16:59:17.885868-05:00",
+  "as_of": "2026-12-16T21:06:55.439704-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
       "price": "326.5700",
       "change_percent": "-0.3387%",
-      "as_of": "2026-12-16T16:59:17.885868-05:00",
+      "as_of": "2026-12-16T21:06:55.439704-05:00",
       "latest_trading_day": "2026-12-16",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
@@ -14,7 +14,7 @@
       "symbol": "COMP",
       "price": "10.2800",
       "change_percent": "-0.3876%",
-      "as_of": "2026-12-16T16:59:17.885868-05:00",
+      "as_of": "2026-12-16T21:06:55.439704-05:00",
       "latest_trading_day": "2026-12-16",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
@@ -23,7 +23,7 @@
       "symbol": "AMZN",
       "price": "250.2900",
       "change_percent": "-0.2312%",
-      "as_of": "2026-12-16T16:59:17.885868-05:00",
+      "as_of": "2026-12-16T21:06:55.439704-05:00",
       "latest_trading_day": "2026-12-16",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
@@ -32,7 +32,7 @@
       "symbol": "GOOGL",
       "price": "266.0000",
       "change_percent": "1.3063%",
-      "as_of": "2026-12-16T16:59:17.885868-05:00",
+      "as_of": "2026-12-16T21:06:55.439704-05:00",
       "latest_trading_day": "2026-12-16",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
@@ -41,7 +41,7 @@
       "symbol": "META",
       "price": "677.9100",
       "change_percent": "3.0697%",
-      "as_of": "2026-12-16T16:59:17.885868-05:00",
+      "as_of": "2026-12-16T21:06:55.439704-05:00",
       "latest_trading_day": "2026-12-16",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
