@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-16T21:06:55.439704-05:00",
+  "as_of": "2026-12-17T13:47:25.801093-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
       "price": "326.5700",
       "change_percent": "-0.3387%",
-      "as_of": "2026-12-16T21:06:55.439704-05:00",
+      "as_of": "2026-12-17T13:47:25.801093-05:00",
       "latest_trading_day": "2026-12-16",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
@@ -14,7 +14,7 @@
       "symbol": "COMP",
       "price": "10.2800",
       "change_percent": "-0.3876%",
-      "as_of": "2026-12-16T21:06:55.439704-05:00",
+      "as_of": "2026-12-17T13:47:25.801093-05:00",
       "latest_trading_day": "2026-12-16",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
@@ -23,7 +23,7 @@
       "symbol": "AMZN",
       "price": "250.2900",
       "change_percent": "-0.2312%",
-      "as_of": "2026-12-16T21:06:55.439704-05:00",
+      "as_of": "2026-12-17T13:47:25.801093-05:00",
       "latest_trading_day": "2026-12-16",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
@@ -32,7 +32,7 @@
       "symbol": "GOOGL",
       "price": "266.0000",
       "change_percent": "1.3063%",
-      "as_of": "2026-12-16T21:06:55.439704-05:00",
+      "as_of": "2026-12-17T13:47:25.801093-05:00",
       "latest_trading_day": "2026-12-16",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
@@ -41,24 +41,24 @@
       "symbol": "META",
       "price": "677.9100",
       "change_percent": "3.0697%",
-      "as_of": "2026-12-16T21:06:55.439704-05:00",
+      "as_of": "2026-12-17T13:47:25.801093-05:00",
       "latest_trading_day": "2026-12-16",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
     }
   ],
   "us_holiday": {
-    "name": "National Chocolate Covered Anything Day",
+    "name": "National Maple Syrup Day",
     "region": "US",
-    "date": "2026-12-16",
-    "link": "https://www.checkiday.com/2dad37ef643819c76af9b37fabda8e46/national-chocolate-covered-anything-day",
+    "date": "2026-12-17",
+    "link": "https://www.checkiday.com/60c1ce2d183cf935680d63aed2f1fb3a/national-maple-syrup-day",
     "source": "Checkiday"
   },
   "world_observance": {
-    "name": "Barbie and Barney Backlash Day",
+    "name": "National Maple Syrup Day",
     "region": "WORLD",
-    "date": "2026-12-16",
-    "link": "https://www.checkiday.com/6f2f98a5988e658e9c561203cc93bc5b/barbie-and-barney-backlash-day",
+    "date": "2026-12-17",
+    "link": "https://www.checkiday.com/60c1ce2d183cf935680d63aed2f1fb3a/national-maple-syrup-day",
     "source": "Checkiday"
   }
 }
