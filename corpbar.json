@@ -1,64 +1,64 @@
 {
-  "as_of": "2026-12-18T18:17:10.485743-05:00",
+  "as_of": "2026-12-21T16:55:10.650250-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
-      "price": "337.7600",
-      "change_percent": "2.7469%",
-      "as_of": "2026-12-18T18:17:10.485743-05:00",
-      "latest_trading_day": "2026-12-18",
+      "price": "342.0100",
+      "change_percent": "1.2583%",
+      "as_of": "2026-12-21T16:55:10.650250-05:00",
+      "latest_trading_day": "2026-12-21",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
     },
     {
       "symbol": "COMP",
-      "price": "10.2700",
-      "change_percent": "0.0000%",
-      "as_of": "2026-12-18T18:17:10.485743-05:00",
-      "latest_trading_day": "2026-12-18",
+      "price": "10.7800",
+      "change_percent": "4.9659%",
+      "as_of": "2026-12-21T16:55:10.650250-05:00",
+      "latest_trading_day": "2026-12-21",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
     },
     {
       "symbol": "AMZN",
-      "price": "264.3800",
-      "change_percent": "1.9080%",
-      "as_of": "2026-12-18T18:17:10.485743-05:00",
-      "latest_trading_day": "2026-12-18",
+      "price": "269.6200",
+      "change_percent": "1.9820%",
+      "as_of": "2026-12-21T16:55:10.650250-05:00",
+      "latest_trading_day": "2026-12-21",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
     },
     {
       "symbol": "GOOGL",
-      "price": "282.4900",
-      "change_percent": "0.9181%",
-      "as_of": "2026-12-18T18:17:10.485743-05:00",
-      "latest_trading_day": "2026-12-18",
+      "price": "290.1600",
+      "change_percent": "2.7151%",
+      "as_of": "2026-12-21T16:55:10.650250-05:00",
+      "latest_trading_day": "2026-12-21",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
     },
     {
       "symbol": "META",
-      "price": "712.4600",
-      "change_percent": "1.2305%",
-      "as_of": "2026-12-18T18:17:10.485743-05:00",
-      "latest_trading_day": "2026-12-18",
+      "price": "722.4900",
+      "change_percent": "1.4078%",
+      "as_of": "2026-12-21T16:55:10.650250-05:00",
+      "latest_trading_day": "2026-12-21",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
     }
   ],
   "us_holiday": {
-    "name": "International Migrants Day",
+    "name": "International Dalek Remembrance Day",
     "region": "US",
-    "date": "2026-12-18",
-    "link": "https://www.checkiday.com/e4a798a9ad12b790d3314c1cfcc60c54/international-migrants-day",
+    "date": "2026-12-21",
+    "link": "https://www.checkiday.com/21608efdd991eda01ef964ce4a3a4abb/international-dalek-remembrance-day",
     "source": "Checkiday"
   },
   "world_observance": {
-    "name": "International Migrants Day",
+    "name": "International Dalek Remembrance Day",
     "region": "WORLD",
-    "date": "2026-12-18",
-    "link": "https://www.checkiday.com/e4a798a9ad12b790d3314c1cfcc60c54/international-migrants-day",
+    "date": "2026-12-21",
+    "link": "https://www.checkiday.com/21608efdd991eda01ef964ce4a3a4abb/international-dalek-remembrance-day",
     "source": "Checkiday"
   }
 }
