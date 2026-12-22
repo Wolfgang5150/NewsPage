@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-21T21:58:19.123510-05:00",
+  "as_of": "2026-12-22T15:07:28.092634-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
       "price": "342.0100",
       "change_percent": "1.2583%",
-      "as_of": "2026-12-21T21:58:19.123510-05:00",
+      "as_of": "2026-12-22T15:07:28.092634-05:00",
       "latest_trading_day": "2026-12-21",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
@@ -14,7 +14,7 @@
       "symbol": "COMP",
       "price": "10.7800",
       "change_percent": "4.9659%",
-      "as_of": "2026-12-21T21:58:19.123510-05:00",
+      "as_of": "2026-12-22T15:07:28.092634-05:00",
       "latest_trading_day": "2026-12-21",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
@@ -23,7 +23,7 @@
       "symbol": "AMZN",
       "price": "269.6200",
       "change_percent": "1.9820%",
-      "as_of": "2026-12-21T21:58:19.123510-05:00",
+      "as_of": "2026-12-22T15:07:28.092634-05:00",
       "latest_trading_day": "2026-12-21",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
@@ -32,7 +32,7 @@
       "symbol": "GOOGL",
       "price": "290.1600",
       "change_percent": "2.7151%",
-      "as_of": "2026-12-21T21:58:19.123510-05:00",
+      "as_of": "2026-12-22T15:07:28.092634-05:00",
       "latest_trading_day": "2026-12-21",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
@@ -41,24 +41,24 @@
       "symbol": "META",
       "price": "722.4900",
       "change_percent": "1.4078%",
-      "as_of": "2026-12-21T21:58:19.123510-05:00",
+      "as_of": "2026-12-22T15:07:28.092634-05:00",
       "latest_trading_day": "2026-12-21",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
     }
   ],
   "us_holiday": {
-    "name": "International Dalek Remembrance Day",
+    "name": "National Cookie Exchange Day",
     "region": "US",
-    "date": "2026-12-21",
-    "link": "https://www.checkiday.com/21608efdd991eda01ef964ce4a3a4abb/international-dalek-remembrance-day",
+    "date": "2026-12-22",
+    "link": "https://www.checkiday.com/7cc6f3afb3328081f70bb3824e6c1c9f/national-cookie-exchange-day",
     "source": "Checkiday"
   },
   "world_observance": {
-    "name": "International Dalek Remembrance Day",
+    "name": "Abilities Day",
     "region": "WORLD",
-    "date": "2026-12-21",
-    "link": "https://www.checkiday.com/21608efdd991eda01ef964ce4a3a4abb/international-dalek-remembrance-day",
+    "date": "2026-12-22",
+    "link": "https://www.checkiday.com/dc25be7d7cab7d9fcb7daee2ff2a7de1/abilities-day",
     "source": "Checkiday"
   }
 }
