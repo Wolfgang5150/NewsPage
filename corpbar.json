@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-22T20:55:24.009549-05:00",
+  "as_of": "2026-12-23T14:45:11.676843-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
       "price": "341.5400",
       "change_percent": "-0.1374%",
-      "as_of": "2026-12-22T20:55:24.009549-05:00",
+      "as_of": "2026-12-23T14:45:11.676843-05:00",
       "latest_trading_day": "2026-12-22",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
@@ -14,7 +14,7 @@
       "symbol": "COMP",
       "price": "10.3900",
       "change_percent": "-3.6178%",
-      "as_of": "2026-12-22T20:55:24.009549-05:00",
+      "as_of": "2026-12-23T14:45:11.676843-05:00",
       "latest_trading_day": "2026-12-22",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
@@ -23,7 +23,7 @@
       "symbol": "AMZN",
       "price": "272.8300",
       "change_percent": "1.1906%",
-      "as_of": "2026-12-22T20:55:24.009549-05:00",
+      "as_of": "2026-12-23T14:45:11.676843-05:00",
       "latest_trading_day": "2026-12-22",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
@@ -32,7 +32,7 @@
       "symbol": "GOOGL",
       "price": "289.9200",
       "change_percent": "-0.0827%",
-      "as_of": "2026-12-22T20:55:24.009549-05:00",
+      "as_of": "2026-12-23T14:45:11.676843-05:00",
       "latest_trading_day": "2026-12-22",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
@@ -41,24 +41,24 @@
       "symbol": "META",
       "price": "732.0400",
       "change_percent": "1.3218%",
-      "as_of": "2026-12-22T20:55:24.009549-05:00",
+      "as_of": "2026-12-23T14:45:11.676843-05:00",
       "latest_trading_day": "2026-12-22",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
     }
   ],
   "us_holiday": {
-    "name": "National Cookie Exchange Day",
+    "name": "National Bake Day",
     "region": "US",
-    "date": "2026-12-22",
-    "link": "https://www.checkiday.com/7cc6f3afb3328081f70bb3824e6c1c9f/national-cookie-exchange-day",
+    "date": "2026-12-23",
+    "link": "https://www.checkiday.com/f6406cccbc429f6ad6bbc41b053d19af/national-bake-day",
     "source": "Checkiday"
   },
   "world_observance": {
-    "name": "Abilities Day",
+    "name": "Festivus",
     "region": "WORLD",
-    "date": "2026-12-22",
-    "link": "https://www.checkiday.com/dc25be7d7cab7d9fcb7daee2ff2a7de1/abilities-day",
+    "date": "2026-12-23",
+    "link": "https://www.checkiday.com/ea52eddd15495db62794001298a2c4b9/festivus",
     "source": "Checkiday"
   }
 }
