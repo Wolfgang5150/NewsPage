@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-23T18:55:14.556491-05:00",
+  "as_of": "2026-12-24T14:44:27.630212-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
       "price": "342.4300",
       "change_percent": "0.2606%",
-      "as_of": "2026-12-23T18:55:14.556491-05:00",
+      "as_of": "2026-12-24T14:44:27.630212-05:00",
       "latest_trading_day": "2026-12-23",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
@@ -14,7 +14,7 @@
       "symbol": "COMP",
       "price": "10.3800",
       "change_percent": "-0.0962%",
-      "as_of": "2026-12-23T18:55:14.556491-05:00",
+      "as_of": "2026-12-24T14:44:27.630212-05:00",
       "latest_trading_day": "2026-12-23",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
@@ -23,7 +23,7 @@
       "symbol": "AMZN",
       "price": "273.2400",
       "change_percent": "0.1503%",
-      "as_of": "2026-12-23T18:55:14.556491-05:00",
+      "as_of": "2026-12-24T14:44:27.630212-05:00",
       "latest_trading_day": "2026-12-23",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
@@ -32,7 +32,7 @@
       "symbol": "GOOGL",
       "price": "289.4200",
       "change_percent": "-0.1725%",
-      "as_of": "2026-12-23T18:55:14.556491-05:00",
+      "as_of": "2026-12-24T14:44:27.630212-05:00",
       "latest_trading_day": "2026-12-23",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
@@ -41,24 +41,24 @@
       "symbol": "META",
       "price": "730.2200",
       "change_percent": "-0.2486%",
-      "as_of": "2026-12-23T18:55:14.556491-05:00",
+      "as_of": "2026-12-24T14:44:27.630212-05:00",
       "latest_trading_day": "2026-12-23",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
     }
   ],
   "us_holiday": {
-    "name": "National Bake Day",
+    "name": "National Eggnog Day",
     "region": "US",
-    "date": "2026-12-23",
-    "link": "https://www.checkiday.com/f6406cccbc429f6ad6bbc41b053d19af/national-bake-day",
+    "date": "2026-12-24",
+    "link": "https://www.checkiday.com/31b222e1f797816ab0f8a7732efde91c/national-eggnog-day",
     "source": "Checkiday"
   },
   "world_observance": {
-    "name": "Festivus",
+    "name": "Christmas Eve",
     "region": "WORLD",
-    "date": "2026-12-23",
-    "link": "https://www.checkiday.com/ea52eddd15495db62794001298a2c4b9/festivus",
+    "date": "2026-12-24",
+    "link": "https://www.checkiday.com/10755c9d4c4153a596367c0600f9ed07/christmas-eve",
     "source": "Checkiday"
   }
 }
