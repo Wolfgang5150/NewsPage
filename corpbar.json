@@ -1,48 +1,48 @@
 {
-  "as_of": "2026-12-25T14:30:50.727841-05:00",
+  "as_of": "2026-12-25T18:39:06.560997-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
       "price": "345.6700",
-      "change_percent": "0.9462%",
-      "as_of": "2026-12-25T14:30:50.727841-05:00",
-      "latest_trading_day": "2026-12-24",
+      "change_percent": "0.0000%",
+      "as_of": "2026-12-25T18:39:06.560997-05:00",
+      "latest_trading_day": "2026-12-25",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
     },
     {
       "symbol": "COMP",
       "price": "10.4800",
-      "change_percent": "0.9634%",
-      "as_of": "2026-12-25T14:30:50.727841-05:00",
-      "latest_trading_day": "2026-12-24",
+      "change_percent": "0.0000%",
+      "as_of": "2026-12-25T18:39:06.560997-05:00",
+      "latest_trading_day": "2026-12-25",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
     },
     {
       "symbol": "AMZN",
       "price": "274.2100",
-      "change_percent": "0.3550%",
-      "as_of": "2026-12-25T14:30:50.727841-05:00",
-      "latest_trading_day": "2026-12-24",
+      "change_percent": "0.0000%",
+      "as_of": "2026-12-25T18:39:06.560997-05:00",
+      "latest_trading_day": "2026-12-25",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
     },
     {
       "symbol": "GOOGL",
       "price": "292.9100",
-      "change_percent": "1.2059%",
-      "as_of": "2026-12-25T14:30:50.727841-05:00",
-      "latest_trading_day": "2026-12-24",
+      "change_percent": "0.0000%",
+      "as_of": "2026-12-25T18:39:06.560997-05:00",
+      "latest_trading_day": "2026-12-25",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
     },
     {
       "symbol": "META",
       "price": "736.8900",
-      "change_percent": "0.9134%",
-      "as_of": "2026-12-25T14:30:50.727841-05:00",
-      "latest_trading_day": "2026-12-24",
+      "change_percent": "0.0000%",
+      "as_of": "2026-12-25T18:39:06.560997-05:00",
+      "latest_trading_day": "2026-12-25",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
     }
