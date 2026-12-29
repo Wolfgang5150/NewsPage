@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-28T18:36:18.588834-05:00",
+  "as_of": "2026-12-29T16:01:04.059654-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
       "price": "343.7600",
       "change_percent": "-0.5526%",
-      "as_of": "2026-12-28T18:36:18.588834-05:00",
+      "as_of": "2026-12-29T16:01:04.059654-05:00",
       "latest_trading_day": "2026-12-28",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
@@ -14,7 +14,7 @@
       "symbol": "COMP",
       "price": "10.4900",
       "change_percent": "0.0954%",
-      "as_of": "2026-12-28T18:36:18.588834-05:00",
+      "as_of": "2026-12-29T16:01:04.059654-05:00",
       "latest_trading_day": "2026-12-28",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
@@ -23,7 +23,7 @@
       "symbol": "AMZN",
       "price": "274.0400",
       "change_percent": "-0.0620%",
-      "as_of": "2026-12-28T18:36:18.588834-05:00",
+      "as_of": "2026-12-29T16:01:04.059654-05:00",
       "latest_trading_day": "2026-12-28",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
@@ -32,7 +32,7 @@
       "symbol": "GOOGL",
       "price": "290.1600",
       "change_percent": "-0.9389%",
-      "as_of": "2026-12-28T18:36:18.588834-05:00",
+      "as_of": "2026-12-29T16:01:04.059654-05:00",
       "latest_trading_day": "2026-12-28",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
@@ -41,24 +41,24 @@
       "symbol": "META",
       "price": "729.1100",
       "change_percent": "-1.0558%",
-      "as_of": "2026-12-28T18:36:18.588834-05:00",
+      "as_of": "2026-12-29T16:01:04.059654-05:00",
       "latest_trading_day": "2026-12-28",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
     }
   ],
   "us_holiday": {
-    "name": "National Card Playing Day",
+    "name": "National \"Get on the Scales\" Day",
     "region": "US",
-    "date": "2026-12-28",
-    "link": "https://www.checkiday.com/19b0a157eeec06aef332299dc7781276/national-card-playing-day",
+    "date": "2026-12-29",
+    "link": "https://www.checkiday.com/0b53cd2b5496f643b98d9adb36133239/national-get-on-the-scales-day",
     "source": "Checkiday"
   },
   "world_observance": {
-    "name": "Boxing Day",
-    "region": "United Kingdom",
-    "date": "2026-12-28",
-    "link": "https://date.nager.at/",
-    "source": "Nager.Date"
+    "name": "National \"Get on the Scales\" Day",
+    "region": "WORLD",
+    "date": "2026-12-29",
+    "link": "https://www.checkiday.com/0b53cd2b5496f643b98d9adb36133239/national-get-on-the-scales-day",
+    "source": "Checkiday"
   }
 }
