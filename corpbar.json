@@ -1,11 +1,11 @@
 {
-  "as_of": "2026-12-30T21:05:38.821533-05:00",
+  "as_of": "2026-12-31T15:45:14.153865-05:00",
   "tickers": [
     {
       "symbol": "AAPL",
       "price": "339.9800",
       "change_percent": "-0.9959%",
-      "as_of": "2026-12-30T21:05:38.821533-05:00",
+      "as_of": "2026-12-31T15:45:14.153865-05:00",
       "latest_trading_day": "2026-12-30",
       "link": "https://www.nasdaq.com/market-activity/stocks/aapl",
       "source": "Nasdaq"
@@ -14,7 +14,7 @@
       "symbol": "COMP",
       "price": "10.1700",
       "change_percent": "-2.6794%",
-      "as_of": "2026-12-30T21:05:38.821533-05:00",
+      "as_of": "2026-12-31T15:45:14.153865-05:00",
       "latest_trading_day": "2026-12-30",
       "link": "https://www.nasdaq.com/market-activity/index/comp",
       "source": "Nasdaq"
@@ -23,7 +23,7 @@
       "symbol": "AMZN",
       "price": "271.8400",
       "change_percent": "-0.7847%",
-      "as_of": "2026-12-30T21:05:38.821533-05:00",
+      "as_of": "2026-12-31T15:45:14.153865-05:00",
       "latest_trading_day": "2026-12-30",
       "link": "https://www.nasdaq.com/market-activity/stocks/amzn",
       "source": "Nasdaq"
@@ -32,7 +32,7 @@
       "symbol": "GOOGL",
       "price": "282.0500",
       "change_percent": "-1.2257%",
-      "as_of": "2026-12-30T21:05:38.821533-05:00",
+      "as_of": "2026-12-31T15:45:14.153865-05:00",
       "latest_trading_day": "2026-12-30",
       "link": "https://www.nasdaq.com/market-activity/stocks/googl",
       "source": "Nasdaq"
@@ -41,24 +41,24 @@
       "symbol": "META",
       "price": "705.1900",
       "change_percent": "-2.3377%",
-      "as_of": "2026-12-30T21:05:38.821533-05:00",
+      "as_of": "2026-12-31T15:45:14.153865-05:00",
       "latest_trading_day": "2026-12-30",
       "link": "https://www.nasdaq.com/market-activity/stocks/meta",
       "source": "Nasdaq"
     }
   ],
   "us_holiday": {
-    "name": "Festival of Enormous Changes at the Last Minute",
+    "name": "National Champagne Day",
     "region": "US",
-    "date": "2026-12-30",
-    "link": "https://www.checkiday.com/81937d5adaf2f8920450fa7890612a50/festival-of-enormous-changes-at-the-last-minute",
+    "date": "2026-12-31",
+    "link": "https://www.checkiday.com/0472a411bb0a40e037e1b9d912949b4d/national-champagne-day",
     "source": "Checkiday"
   },
   "world_observance": {
-    "name": "Bacon Day",
+    "name": "World Peace Meditation Day",
     "region": "WORLD",
-    "date": "2026-12-30",
-    "link": "https://www.checkiday.com/2d2dee204b75a755f1e0852678be913d/bacon-day",
+    "date": "2026-12-31",
+    "link": "https://www.checkiday.com/12816a4d6df7078aed55032cfa78e90e/world-peace-meditation-day",
     "source": "Checkiday"
   }
 }
